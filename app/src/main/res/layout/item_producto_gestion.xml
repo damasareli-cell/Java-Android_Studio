@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_producto"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent" />
+
+        <TextView
+            android:id="@+id/tv_nombre_p"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Nombre Producto"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/iv_editar_p"
+            app:layout_constraintStart_toEndOf="@id/iv_producto"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_categoria_p"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Categoría"
+            android:textColor="@color/orange_vibrant"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="@id/tv_nombre_p"
+            app:layout_constraintStart_toStartOf="@id/tv_nombre_p"
+            app:layout_constraintTop_toBottomOf="@id/tv_nombre_p" />
+
+        <TextView
+            android:id="@+id/tv_stock_p"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stock: 10"
+            android:textColor="@color/deep_charcoal"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tv_nombre_p"
+            app:layout_constraintTop_toBottomOf="@id/tv_categoria_p" />
+
+        <TextView
+            android:id="@+id/tv_precio_p"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="L0.00"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tv_nombre_p"
+            app:layout_constraintTop_toBottomOf="@id/tv_stock_p" />
+
+        <ImageView
+            android:id="@+id/iv_extras_p"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_input_add"
+            app:layout_constraintEnd_toStartOf="@+id/iv_editar_p"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="#4CAF50" />
+
+        <ImageView
+            android:id="@+id/iv_editar_p"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:padding="4dp"
+            android:layout_marginEnd="8dp"
+            android:src="@android:drawable/ic_menu_edit"
+            app:layout_constraintEnd_toStartOf="@+id/iv_eliminar_p"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/deep_charcoal" />
+
+        <ImageView
+            android:id="@+id/iv_eliminar_p"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_menu_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="#FF5252" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

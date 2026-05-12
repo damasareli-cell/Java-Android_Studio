@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <attr name="toolbarBackground" format="color" />
+    <attr name="navigationBackground" format="color" />
+
+    <!-- Theme Light -->
+    <style name="Theme.BukanaApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_orange</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@color/bg_light</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/text_main_light</item>
+        
+        <!-- Custom attributes -->
+        <item name="toolbarBackground">@color/white</item>
+        <item name="navigationBackground">@color/white</item>
+    </style>
+</resources>

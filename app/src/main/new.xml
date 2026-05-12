@@ -1,0 +1,5 @@
+<!-- En actividad_recuperar_password.xml -->
+<TextView
+    android:id="@+id/tv_titulo_recuperar"...android:textColor="#FFFFFF" /> <!-- Blanco para el título sobre fondo oscuro -->
+
+<TextView...android:textColor="#000000" /> <!-- Negro para las instrucciones -->

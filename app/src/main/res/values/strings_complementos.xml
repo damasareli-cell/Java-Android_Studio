@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_gestion_complementos">Gestión de Complementos</string>
+    <string name="label_nombre_complemento">Nombre del Complemento</string>
+    <string name="label_precio_complemento">Precio (L.)</string>
+    <string name="btn_agregar_complemento">Agregar Complemento</string>
+    <string name="hint_nombre_complemento">Ej: Queso Extra</string>
+    <string name="hint_precio_complemento">0.00</string>
+</resources>
